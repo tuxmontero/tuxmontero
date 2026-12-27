@@ -95,4 +95,3 @@ More writing at [jonathanmontero.com/en/blog](https://jonathanmontero.com/en/blo
 - GitHub: [@tuxmontero](https://github.com/tuxmontero)
 - X: [@jonmonterox](https://x.com/jonmonterox)
 - Instagram: [@linuxparamortales](https://www.instagram.com/linuxparamortales/)
-- RSS: [jonathanmontero.com/en/feed.xml](https://jonathanmontero.com/en/feed.xml)
