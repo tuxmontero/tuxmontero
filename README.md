@@ -14,6 +14,32 @@ craft:  automate the repeatable
 belief: clear systems are easier to operate
 ```
 
+## System boot
+
+![tuxmontero boot dashboard](https://github-readme-insight-terminal-asci.vercel.app/svg/dashboard?user=tuxmontero&theme=boot)
+
+## Neofetch
+
+![tuxmontero neofetch](https://github-readme-insight-terminal-asci.vercel.app/svg/neofetch?user=tuxmontero&theme=boot&color=1)
+
+## Live signal
+
+![GitHub stats](https://github-readme-insight-terminal-asci.vercel.app/svg/stats?user=tuxmontero&theme=boot)
+
+![GitHub streak](https://github-readme-insight-terminal-asci.vercel.app/svg/streak?user=tuxmontero&theme=boot)
+
+![GitHub top languages](https://github-readme-insight-terminal-asci.vercel.app/svg/top-lang?user=tuxmontero&theme=boot&top=8)
+
+## Toolbox
+
+![Skills](https://github-readme-insight-terminal-asci.vercel.app/svg/skills?i=linux,docker,kubernetes,aws,proxmox,ansible,terraform,gnubash,git,ubuntu,debian,prometheus&theme=boot&perline=6)
+
+## Processes and recent commits
+
+![Repositories in htop](https://github-readme-insight-terminal-asci.vercel.app/svg/htop?user=tuxmontero&theme=boot&lines=8)
+
+![Recent commits](https://github-readme-insight-terminal-asci.vercel.app/svg/git-log?user=tuxmontero&theme=boot&lines=8)
+
 ## Areas of practice
 
 | | |
